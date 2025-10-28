@@ -1,0 +1,19 @@
+.animate-fade-in {
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.animate-slide-in {
+  transform: translateY(50px);
+  opacity: 0;
+  transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body {
+  padding-top: 60px; /* Adjust based on header height to prevent content overlap */
+}

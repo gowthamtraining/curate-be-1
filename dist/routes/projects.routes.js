@@ -1,0 +1,21 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = __importDefault(require("express"));
+const controllers_1 = require("../controllers");
+const generateController_1 = require("../controllers/generateController");
+const router = express_1.default.Router();
+router.post("/getProjectContentData", controllers_1.projectsController.getProjectContentData);
+router.post("/generate-website", generateController_1.handleGenerate);
+router.get("/get-chat/:projectId", generateController_1.getChatHistory);
+router.get("/deleteProject/:id", controllers_1.projectsController.deleteProjectController);
+router.post("/createProject", controllers_1.projectsController.createProjectController);
+router.post("/updateContent", controllers_1.projectsController.updateContentController);
+router.post("/saveEditorData", controllers_1.projectsController.saveEditorDataController);
+router.get("/getChatHistory/:projectId", controllers_1.projectsController.getChatHistoryController);
+router.get("/getProjectData/:projectId", controllers_1.projectsController.getProjectDataController);
+router.get("/getAllProjects/:userId", controllers_1.projectsController.getAllProjectsController);
+router.post("/getGitBranches/:projectId", controllers_1.projectsController.getGitBranches);
+exports.default = router;

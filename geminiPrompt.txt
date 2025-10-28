@@ -1,0 +1,47 @@
+Create a landing-page project for a business called "Quia maiores explica" in the "fashionAndRestaurant" industry.
+
+🎯 Requirements:
+- Use React + Vite
+- Create a folder named "generatedSkeleton"
+- Set up React Router DOM for the following pages: Contact Us, Landing Page, Services, Portfolio, Blog, FAQ
+- Create placeholder JSX files for each page under /src/pages
+- Typography: classic-serif
+- Voice tone: Professional, Friendly, Trustworthy, Creative
+- Brand colors:
+  - Primary: #000000
+  - Secondary: #ffffff
+- Support multi-language: yes (add placeholder switch)
+- Add placeholder code/comments for:
+  - Animations
+  - Interactive Elements
+  - Loading Animation
+  - Parallax Scrolling
+  - Hover Effects
+- Add a shared layout with Header and Footer
+- Each page should only display a placeholder heading (e.g. "<Page Name> Page")
+
+📁 Folder structure:
+
+generatedSkeleton/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   │   ├── ContactUs.jsx
+│   │   ├── LandingPage.jsx
+│   │   ├── Services.jsx
+│   │   ├── Portfolio.jsx
+│   │   ├── Blog.jsx
+│   │   ├── FAQ.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── i18n.js
+├── index.html
+├── package.json
+└── vite.config.js
+
+After generating files, run:
+
+cd generatedSkeleton
+npm install
+npm run dev

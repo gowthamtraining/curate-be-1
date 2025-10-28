@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                        // Modern JavaScript
+    "module": "CommonJS",                      // Node.js uses CommonJS
+    "rootDir": "./src",                        // Source folder
+    "outDir": "./dist",                        // Compiled JS output
+    "esModuleInterop": true,                   // Allow default imports
+    "forceConsistentCasingInFileNames": true,  // Case-sensitive paths
+    "strict": true,                            // Enable strict mode
+    "skipLibCheck": true,                      // Skip node_modules type check
+    "resolveJsonModule": true,                 // Allow importing JSON files
+    "moduleResolution": "node"
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
